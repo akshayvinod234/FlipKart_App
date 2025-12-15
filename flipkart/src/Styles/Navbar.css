@@ -1,0 +1,88 @@
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.navlinks{
+    display: flex;
+    gap:38px
+}
+.login{
+    display: flex;
+}
+.cart{
+    display: flex;
+}
+
+.seller{
+    display: flex;
+}
+.searchBox{
+    position: relative;
+    bottom:10px;
+}
+.searchBox input{
+   width:560px ;
+   height: 35px;
+   border-radius: 0px 10px 10px 0px;
+   border-style: none;
+   background-color: rgb(240, 243, 243);
+   position: relative;
+   left:20px;
+   text-align: left;
+   font-size: 16px;
+}
+p{
+    font-size: 14px;
+}
+.logo img{
+    position: relative;
+    left:45px;
+    top:8px
+}
+.searchBox svg{
+    position: relative;
+    left:20px;
+    top:13px;
+    background-color: rgb(240, 243, 243);
+    height: 37px;
+    width:30px;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.login img{
+  height: 20px;  
+  position: relative;
+  top:10px;
+}
+.login p{
+    position:relative;
+    left:7px;
+}
+
+.cart img{
+  height: 20px;  
+  position: relative;
+  top:10px;  
+}
+
+.cart p{
+    position:relative;
+    left:7px; 
+}
+
+.seller img{
+height: 20px;  
+  position: relative;
+  top:10px;  
+}
+
+.seller p{
+    position:relative;
+    left:7px; 
+}
+.burger img{
+    height: 22px;
+    position: relative;
+    top:10px;
+}
